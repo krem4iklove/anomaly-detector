@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pkl
+*.keras
+*.h5
+data/
+logs/
+*.pcap
+*.db
+vscode.deb
+.DS_Store
